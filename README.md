@@ -11,4 +11,4 @@ More writings: [omrilotan.medium.com](https://omrilotan.medium.com)
 
 ### Recently active on
 
-[![hamed-elfayome/Claude-Usage-Tracker](https://github-readme-stats.vercel.app/api/pin/?username=hamed-elfayome&repo=Claude-Usage-Tracker&show_owner=true)](https://github.com/hamed-elfayome/Claude-Usage-Tracker)
+[![longlanepasture/longlanepasture.org](https://github-readme-stats.vercel.app/api/pin/?username=longlanepasture&repo=longlanepasture.org&show_owner=true)](https://github.com/longlanepasture/longlanepasture.org)
