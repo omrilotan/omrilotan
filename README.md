@@ -11,4 +11,5 @@ More writings: [omrilotan.medium.com](https://omrilotan.medium.com)
 
 ### Recently active on
 
+[![cloudflare/web-bot-auth](https://github-readme-stats.vercel.app/api/pin/?username=cloudflare&repo=web-bot-auth&show_owner=true)](https://github.com/cloudflare/web-bot-auth)
 [![longlanepasture/longlanepasture.org](https://github-readme-stats.vercel.app/api/pin/?username=longlanepasture&repo=longlanepasture.org&show_owner=true)](https://github.com/longlanepasture/longlanepasture.org)
