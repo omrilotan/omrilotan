@@ -8,8 +8,3 @@
 <a href="https://itnext.io/whos-watching-production-when-the-agents-ship-7636afdfed5f"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/05-dark.svg"><img alt="Who’s Watching Production When the Agents Ship?" src="cards/05-light.svg" width="420"></picture></a> <a href="https://itnext.io/when-everyone-reshapes-their-own-software-what-keeps-us-speaking-the-same-language-f7b31ce42f26"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/06-dark.svg"><img alt="When Everyone Reshapes Their Own Software, What Keeps Us Speaking the Same Language?" src="cards/06-light.svg" width="420"></picture></a><br>
 
 More writings: [omrilotan.medium.com](https://omrilotan.medium.com)
-
-### Recently active on
-
-[![cloudflare/web-bot-auth](https://github-readme-stats.vercel.app/api/pin/?username=cloudflare&repo=web-bot-auth&show_owner=true)](https://github.com/cloudflare/web-bot-auth)
-[![longlanepasture/longlanepasture.org](https://github-readme-stats.vercel.app/api/pin/?username=longlanepasture&repo=longlanepasture.org&show_owner=true)](https://github.com/longlanepasture/longlanepasture.org)
