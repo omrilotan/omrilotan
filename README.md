@@ -8,3 +8,7 @@
 <a href="https://itnext.io/whos-watching-production-when-the-agents-ship-7636afdfed5f"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/05-dark.svg"><img alt="Who’s Watching Production When the Agents Ship?" src="cards/05-light.svg" width="420"></picture></a> <a href="https://itnext.io/when-everyone-reshapes-their-own-software-what-keeps-us-speaking-the-same-language-f7b31ce42f26"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/06-dark.svg"><img alt="When Everyone Reshapes Their Own Software, What Keeps Us Speaking the Same Language?" src="cards/06-light.svg" width="420"></picture></a><br>
 
 More writings: [omrilotan.medium.com](https://omrilotan.medium.com)
+
+### Recently active on
+
+[![community-distributed-library/community-distributed-library](https://github-readme-stats.vercel.app/api/pin/?username=community-distributed-library&repo=community-distributed-library&show_owner=true)](https://github.com/community-distributed-library/community-distributed-library)
