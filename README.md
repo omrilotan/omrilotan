@@ -11,5 +11,5 @@ More writings: [omrilotan.medium.com](https://omrilotan.medium.com)
 
 ### Recently active on
 
-[![community-distributed-library/.github](https://github-readme-stats.vercel.app/api/pin/?username=community-distributed-library&repo=.github&show_owner=true)](https://github.com/community-distributed-library/.github)
 [![community-distributed-library/community-distributed-library](https://github-readme-stats.vercel.app/api/pin/?username=community-distributed-library&repo=community-distributed-library&show_owner=true)](https://github.com/community-distributed-library/community-distributed-library)
+[![community-distributed-library/.github](https://github-readme-stats.vercel.app/api/pin/?username=community-distributed-library&repo=.github&show_owner=true)](https://github.com/community-distributed-library/.github)
