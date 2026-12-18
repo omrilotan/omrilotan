@@ -8,9 +8,3 @@
 <a href="https://itnext.io/their-drawings-their-rules-building-web-games-with-my-kids-and-a-coding-agent-c08ac746fd30"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/05-dark.svg"><img alt="Their Drawings, Their Rules: Building Web Games with My Kids and a Coding Agent" src="cards/05-light.svg" width="420"></picture></a> <a href="https://itnext.io/whos-watching-production-when-the-agents-ship-7636afdfed5f"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/06-dark.svg"><img alt="Who’s Watching Production When the Agents Ship?" src="cards/06-light.svg" width="420"></picture></a><br>
 
 More writings: [omrilotan.medium.com](https://omrilotan.medium.com)
-
-### Recently active on
-
-[![community-distributed-library/community-distributed-library](https://github-readme-stats.vercel.app/api/pin/?username=community-distributed-library&repo=community-distributed-library&show_owner=true)](https://github.com/community-distributed-library/community-distributed-library)
-[![cloudflare/web-bot-auth](https://github-readme-stats.vercel.app/api/pin/?username=cloudflare&repo=web-bot-auth&show_owner=true)](https://github.com/cloudflare/web-bot-auth)
-[![community-distributed-library/.github](https://github-readme-stats.vercel.app/api/pin/?username=community-distributed-library&repo=.github&show_owner=true)](https://github.com/community-distributed-library/.github)
